@@ -3,13 +3,14 @@
 * Description ([ISSUE](https://folio-org.atlassian.net/browse/ISSUE))
 
 ### New APIs versions
-* Provides `API_NAME vX.Y`
+* Provides `specification-storage v1.1`
 * Requires `API_NAME vX.Y`
 
 ### Features
-* Description ([ISSUE](https://folio-org.atlassian.net/browse/ISSUE))
+* Add optional `preserveLocal` query parameter to the specification sync endpoint to keep local changes
 
 ### Bug fixes
+* Add `specification-storage.specification.item.sync.execute`, `specification-storage.indicator-codes.item.put` and `specification-storage.indicator-codes.item.delete` to the `specification-storage.all` permission set
 * Change the "500" status code to "400" when the request has invalid UUID ([MRSPECS-52](https://folio-org.atlassian.net/browse/MRSPECS-52))
 
 ### Tech Dept
